@@ -1,0 +1,12 @@
+# TransitSight — Python 3.12 recommended (NOT 3.13/3.14: astro wheels lag)
+lightkurve>=2.6
+astropy>=8.0
+numpy>=2.0
+pandas>=2.0
+scipy>=1.13
+scikit-learn>=1.5
+matplotlib>=3.8
+wotan>=1.10
+batman-package>=2.5
+transitleastsquares>=1.32
+setuptools          # provides distutils that batman needs on Python 3.12+

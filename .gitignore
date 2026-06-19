@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.fits
+.lightkurve-cache/
+mastDownload/
+result.png

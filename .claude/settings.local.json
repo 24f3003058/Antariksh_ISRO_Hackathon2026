@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --list)",
+      "Bash(where python *)",
+      "Bash(py -3.12 -m venv .venv)",
+      "Bash(./.venv/Scripts/python.exe --version)",
+      "Bash(./.venv/Scripts/python.exe -m pip install batman-package wotan transitleastsquares)",
+      "Bash(./.venv/Scripts/python.exe -c ' *)",
+      "Bash(./.venv/Scripts/python.exe demo.py)",
+      "Bash(./.venv/Scripts/python.exe -m pip install setuptools --quiet)",
+      "Bash(./.venv/Scripts/python.exe -c \"import setuptools, batman; print\\('batman OK'\\)\")"
+    ]
+  }
+}
