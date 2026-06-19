@@ -5,3 +5,4 @@ __pycache__/
 .lightkurve-cache/
 mastDownload/
 result.png
+.claude/
