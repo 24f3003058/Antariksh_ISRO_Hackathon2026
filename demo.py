@@ -11,6 +11,7 @@ It will:
   4. save a figure 'result.png' for your live demo.
 """
 
+
 import sys
 import warnings
 warnings.filterwarnings("ignore")
