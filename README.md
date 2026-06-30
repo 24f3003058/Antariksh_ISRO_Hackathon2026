@@ -39,6 +39,26 @@ Outputs the detected parameters to the console and saves `result.png`.
 
 ---
 
+## Web interface (React frontend + FastAPI backend)
+A full dashboard wraps the pipeline: enter a TESS target, watch the 7 stages run,
+and see the classification verdict, parameters, and light-curve charts.
+
+```bash
+# Terminal 1 — API (serves the real pipeline)
+.venv\Scripts\activate
+uvicorn api:app --reload --port 8000
+
+# Terminal 2 — frontend
+cd frontend
+npm install
+npm run dev            # http://localhost:5173
+```
+The frontend auto-detects the backend (shows a "Live · real TESS data" badge). If
+the API isn't running it falls back to a clearly-labelled demo mode. See
+`frontend/README.md` and `api.py`.
+
+---
+
 ## Methodology (pipeline stages)
 1. **Load** — pull a real TESS light curve via `lightkurve` (no bulk download).
 2. **Detrend** — remove slow stellar/instrument trends with a robust `wotan`

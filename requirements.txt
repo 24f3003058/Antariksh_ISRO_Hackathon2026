@@ -10,3 +10,7 @@ wotan>=1.10
 batman-package>=2.5
 transitleastsquares>=1.32
 setuptools          # provides distutils that batman needs on Python 3.12+
+
+# --- API (serves the React frontend) ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
